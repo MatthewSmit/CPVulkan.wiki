@@ -14,6 +14,7 @@ Additionally, not all features are currently implemented, yet will be.
 * Queries
 * Point Rendering
 * Line Rendering
+* Compressed Textures
 
 # Extensions not currently implemented
 * VK_KHR_8bit_storage
