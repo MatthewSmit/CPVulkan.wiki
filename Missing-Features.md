@@ -22,7 +22,6 @@ Additionally, not all features are currently implemented, yet will be.
 * VK_KHR_depth_stencil_resolve
 * VK_KHR_display
 * VK_KHR_draw_indirect_count
-* VK_KHR_driver_properties
 * VK_KHR_external_fence_fd
 * VK_KHR_external_fence_win32
 * VK_KHR_external_memory_fd
