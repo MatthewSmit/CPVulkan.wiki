@@ -82,7 +82,6 @@ Additionally, not all features are currently implemented, yet will be.
 * VK_EXT_post_depth_coverage
 * VK_EXT_queue_family_foreign
 * VK_EXT_sample_locations
-* VK_EXT_sampler_filter_minmax
 * VK_EXT_scalar_block_layout
 * VK_EXT_separate_stencil_usage
 * VK_EXT_shader_demote_to_helper_invocation
