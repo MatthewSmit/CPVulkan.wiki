@@ -77,7 +77,6 @@ Additionally, not all features are currently implemented, yet will be.
 * VK_EXT_line_rasterization
 * VK_EXT_memory_budget
 * VK_EXT_memory_priority
-* VK_EXT_pipeline_creation_feedback
 * VK_EXT_post_depth_coverage
 * VK_EXT_queue_family_foreign
 * VK_EXT_sample_locations
