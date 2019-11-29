@@ -18,7 +18,7 @@
 
         mkdir build
         cd build
-        cmake ..
+        cmake .. -DCMAKE_TOOLCHAIN_FILE=$VCPKG_INSTALLATION_ROOT/scripts/buildsystems/vcpkg.cmake
 1. Build
     1. If Visual Studio: Open CPVulkan.sln and build.
     2. If Make: `make -j4`
