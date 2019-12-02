@@ -52,7 +52,6 @@ Additionally, not all features are currently implemented, yet will be.
 * VK_EXT_acquire_xlib_display
 * VK_EXT_astc_decode_mode
 * VK_EXT_blend_operation_advanced
-* VK_EXT_buffer_device_address
 * VK_EXT_calibrated_timestamps
 * VK_EXT_conditional_rendering
 * VK_EXT_conservative_rasterization
